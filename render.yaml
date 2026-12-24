@@ -18,4 +18,4 @@ services:
     healthCheckPath: /healthz
     envVars:
       - key: NODE_VERSION
-        value: 24.22.1
+        value: 24.24.0
